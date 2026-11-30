@@ -1,4 +1,4 @@
-var proxy = "PROXY va32proxy02.lenovo.com:3128";
+var proxy = "PROXY va32proxy01.lenovo.com:3128";
 
 var rules = [
     "*.adobe-identity.com",
