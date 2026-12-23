@@ -691,7 +691,17 @@ var rules = [
     "bard.google.com",
     "*.bard.google.com",
     "gemini-api.googleusercontent.com",
-    "*.gemini-api.googleusercontent.com"
+    "*.gemini-api.googleusercontent.com",
+    "*.openai.com",
+    "*.oaistatic.com",
+    "oaiusercontent.com",
+    "*.oaiusercontent.com",
+    "*.auth0.com",
+    "challenges.cloudflare.com",
+    "*.sentry.io",
+    "*.featuregates.org",
+    "*.intercom.io",
+    "*.intercomcdn.com"
 ];
 
 function createDict()
